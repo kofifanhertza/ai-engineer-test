@@ -29,7 +29,7 @@ if uploaded_file is not None:
         num_items = st.number_input("Number of Items", min_value=0, step=1, value=len(items_data))
         with st.form("receipt_form"):
             st.header("Receipt")
-            store_input = st.text_input("Company", value=store)
+            store_input = st.text_input("Store", value=store)
             date_input = st.text_input("Receipt Date", value=date)
 
             current_form_items = []
